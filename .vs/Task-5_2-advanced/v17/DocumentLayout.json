@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\maxko\\source\\repos\\Task-5_2-advanced\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D41C4DD-8840-48E3-A23D-7D6BA1E045CD}|Task-5_2-advanced.vcxproj|C:\\Users\\maxko\\source\\repos\\Task-5_2-advanced\\Task-5_2-advanced.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7D41C4DD-8840-48E3-A23D-7D6BA1E045CD}|Task-5_2-advanced.vcxproj|solutionrelative:Task-5_2-advanced.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Task-5_2-advanced.cpp",
+              "DocumentMoniker": "C:\\Users\\maxko\\source\\repos\\Task-5_2-advanced\\Task-5_2-advanced.cpp",
+              "RelativeDocumentMoniker": "Task-5_2-advanced.cpp",
+              "ToolTip": "C:\\Users\\maxko\\source\\repos\\Task-5_2-advanced\\Task-5_2-advanced.cpp",
+              "RelativeToolTip": "Task-5_2-advanced.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-20T11:51:31.038Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
